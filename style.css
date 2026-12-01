@@ -89,6 +89,12 @@ font-weight: bold;
 }
 .btn-tema-escuro{
     position: fixed;
+ bottom: fixed;
+ right: 16px;
+ font-size:32px;
+ padding: 12px;
+ background-color: var(--cor-primaria);
+ border-radius; 50%;
 }
 
 
